@@ -1,0 +1,61 @@
+.hero {
+    position: relative;
+    /* grid */
+    display: grid;
+    row-gap: 48px;
+    padding-block: 64px;
+
+    h1 {
+        font-size: var(--fs-1);
+        color: var(--color-blue-900);
+    }
+
+    p {
+        margin-block: 24px 40px;
+    }
+
+    picture {
+        max-width: 37.5rem;
+        justify-self: center;
+        margin-left: -20px;
+        margin-right: -20px;
+        pointer-events: none;
+    }
+}
+
+@media (width >=50.625rem) {
+    .hero {
+        grid-template-columns: repeat(2, 1fr);
+        position: relative;
+        padding-block: 100px;
+    }
+
+    .hero_text {
+        padding-block: 42px;
+        padding-block-end: 0;
+    }
+
+    picture {
+        position: absolute;
+        max-width: none;
+        right: 0;
+        margin-left: 0;
+        margin-right: 0;
+        translate: 29% -12%;
+    }
+}
+
+@media (width >=75rem) {
+    .hero {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+
+    .hero__text {
+        padding-block: 110px;
+    }
+
+    .hero picture {
+        max-width: 1040px;
+        translate: 46% -28%;
+    }
+}
